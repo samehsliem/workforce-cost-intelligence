@@ -67,10 +67,17 @@ Designed from a real operational management perspective, the warehouse enforces 
 | **Technicians (`Tech.`)** | 51 | 31,076.0 hrs | 55.15% | 1,792,200 EGP | 45.19% | 400 EGP / day |
 | **Total Plant** | **83** | **56,344.0 hrs** | **100.0%** | **3,966,000 EGP** | **100.0%** | — |
 
-### Visual Outputs (`data/charts_output/`)
-1. **Position & Specialty Contribution (`01_position_category_nested_donut.png`):** Nested donut breakdown comparing worked-hour share vs. budget share across all 8 engineering (`EA–ED`) and technical (`TA–TD`) specialties.
-2. **Monthly Cost & Payable Days Trend (`02_monthly_cost_and_payable_days.png`):** Dual-axis time series tracking monthly outsourcing spend (peaking at **459,080 EGP** in `2026-10`) alongside total payable days.
-3. **Top Overtime & FTE Nomination Candidates (`03_top_fte_nomination_candidates.png`):** Horizontal ranking of the top 12 contractors by weighted extra hours (`1.2x OT + 1.5x Rest + 2.0x Holiday`), led by **إسلام سالم محمود (`Tech. - TA`, 117.6 hrs)** and **رامي رفعت إبراهيم (`Tech. - TB`, 114.4 hrs)**.
+### Visual Outputs (`assets/charts_output/`)
+
+1. **Position & Specialty Contribution:** Nested donut comparing worked-hour and budget shares across engineering (EA–ED) and technical (TA–TD) roles.
+2. **Monthly Cost & Payable Days Trend:** Dual-axis chart tracking monthly spend (peaking at **459,080 EGP** in October 2026) and payable days.
+3. **Top Overtime & FTE Nomination Candidates:** Ranking of the top 12 contractors by weighted extra hours, led by **إسلام سالم محمود (117.6 hrs)** and **رامي رفعت إبراهيم (114.4 hrs)**.
+
+![Position & Specialty Contribution](assets/charts_output/01_position_category_nested_donut.png)
+![Monthly Cost & Payable Days Trend](assets/charts_output/02_monthly_cost_and_payable_days.png)
+![Top FTE Nomination Candidates](assets/charts_output/03_top_fte_nomination_candidates.png)
+
+
 
 ---
 
